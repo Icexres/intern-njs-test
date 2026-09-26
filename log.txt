@@ -21,3 +21,6 @@ Learn about global state management redux and zustand for state management.
 
 week 8: 
 Learnt about testing in next js using Jest and e2e testing using playwright.
+
+week9:
+Learnt about accessibiliyu fundamentals (A11y) lazy loading through dynamic in nextjs and lighthouse auditing to determine metrics of a page.
